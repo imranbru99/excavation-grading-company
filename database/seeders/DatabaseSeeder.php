@@ -242,5 +242,7 @@ Staff: field hours and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
